@@ -1,36 +1,44 @@
 <?php get_header(); ?>
-    <div class="container" id="main-container">
-      <div id="articles" class="col-md-12">
-       <?php if ( have_posts() ) : ?>
-        <?php while ( have_posts() ) : the_post(); ?>
-        <article <?php post_class(array('col-sm-4','main',)); ?>>
-            <?php
-                if (is_sticky($post_ID)) {
-                    echo '<img src="' . callFirstImg() . '" alt="Cover" id="cover">';
-                    echo get_the_post_thumbnail($post_id,'thumbnail');
-                }
-                else{
-                    echo get_the_post_thumbnail($post_id,'thumbnail');
-                }
-            ?>
-            <span class="cat"><?php the_category(' ') ?></span>
-            <span class="bg"></span>
-            <span class="title"><a href="<?php the_permalink() ?>"><h3><?php the_title(); ?></h3></a></span>
-            <span class="author"><?php the_author_posts_link(); ?> - <?php the_time('j F Y') ?></span>
-            <?php // the_content(''); ?>
-            <?php //the_permalink() ?>
-        </article>       
-        <?php endwhile; ?>
-       </div>
-       <?php wp_paginate() ?>
-       <?php else : ?>
-       <div class="col-lg-12" style="text-align:center;direction:rtl;font: normal 2rem mitra;">
-          <br><br><br><br>
-          <h2 style="font: bold 3rem mitra;">خطای 404 - یافت نشد!</h2>
-          <span>احتمالا چیزی که بدنبالش هستید پاک شده است یا لینک مرجع شما مشکل دارد. لطفا جستجو نمایید.</span>
-          <br><br><br><br>
-       </div>
-    <?php endif; ?>
-    </div>
-    &nbsp;
+<div class="shell layout">
+
+	<main id="main" tabindex="-1">
+		<?php if ( is_archive() ) : ?>
+			<header class="listing">
+				<?php the_archive_title( '<h1>', '</h1>' ); ?>
+				<?php the_archive_description(); ?>
+			</header>
+		<?php elseif ( is_search() ) : ?>
+			<h1 class="listing">
+				<?php
+				/* translators: %s: The visitor's search term. */
+				printf( esc_html__( 'Search results for: %s', 'donext' ), '<bdi>' . esc_html( get_search_query( false ) ) . '</bdi>' );
+				?>
+			</h1>
+		<?php elseif ( is_home() && ! is_front_page() ) : ?>
+			<h1 class="listing"><?php single_post_title(); ?></h1>
+		<?php endif; ?>
+
+		<?php if ( have_posts() ) : ?>
+			<div class="entries">
+				<?php while ( have_posts() ) : ?>
+					<?php the_post(); ?>
+					<?php get_template_part( 'entry' ); ?>
+					<?php if ( is_singular() && ( comments_open() || get_comments_number() ) ) : ?>
+						<?php comments_template(); ?>
+					<?php endif; ?>
+				<?php endwhile; ?>
+			</div>
+			<?php the_posts_pagination(); ?>
+		<?php else : ?>
+			<div class="empty">
+				<?php if ( is_404() ) : ?>
+					<h1><?php esc_html_e( 'Page not found', 'donext' ); ?></h1>
+				<?php endif; ?>
+				<p><?php esc_html_e( 'Nothing found. Try searching for something else.', 'donext' ); ?></p>
+				<?php get_search_form(); ?>
+			</div>
+		<?php endif; ?>
+	</main>
+
+</div>
 <?php get_footer(); ?>
