@@ -1,0 +1,117 @@
+# Translations for donext.
+# Distributed under the same license as donext.
+msgid ""
+msgstr ""
+"Project-Id-Version: donext VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"PO-Revision-Date: 2026-12-17 00:00+0000\n"
+"Last-Translator: Theme contributors\n"
+"Language: tr_TR\n"
+"Language-Team: tr_TR <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#. Author of the theme
+#: style.css:4
+msgid "Araz Gray"
+msgstr "Araz Gray"
+
+#: comments.php:15
+msgid "Your comment"
+msgstr "Yorumunuz"
+
+#: footer.php:7 header.php:31
+msgid "Home"
+msgstr "Ana sayfa"
+
+#: footer.php:28
+msgid "Non-commercial use is permitted with attribution."
+msgstr "Kaynak gösterildiği sürece ticari olmayan kullanıma izin verilir."
+
+#: functions.php:68
+msgid "Sidebar"
+msgstr "Kenar çubuğu"
+
+#: functions/theme-language.php:35
+msgid "Select a valid theme language."
+msgstr "Geçerli bir tema dili seçin."
+
+#: functions/theme-language.php:43
+msgid "Theme Settings"
+msgstr "Tema ayarları"
+
+#: functions/theme-language.php:81
+msgid "Theme Language"
+msgstr "Tema dili"
+
+#: functions/theme-language.php:84
+msgid "Use WordPress Site Language"
+msgstr "WordPress site dilini kullan"
+
+#: functions/theme-language.php:89
+msgid ""
+"Changes the public theme interface and text direction. The dashboard and your content are "
+"not changed."
+msgstr ""
+"Sitenin ziyaretçilere görünen arayüzünü ve yazı yönünü değiştirir. Yönetim paneli ve "
+"içerikleriniz değişmez."
+
+#: header.php:14
+msgid "Beta"
+msgstr "Beta"
+
+#: header.php:18
+msgid "Subscribe to receive new DoNext posts by email."
+msgstr "Yeni DoNext yazılarını e-posta ile almak için abone olun."
+
+#: header.php:20
+msgid "Your Email"
+msgstr "E-posta adresiniz"
+
+#: header.php:21
+msgid "Subscribe"
+msgstr "Abone ol"
+
+#: header.php:28
+msgid "Primary navigation"
+msgstr "Ana gezinme menüsü"
+
+#: header.php:29
+msgid "Categories"
+msgstr "Kategoriler"
+
+#: header.php:46 header.php:48
+msgid "Search"
+msgstr "Ara"
+
+#: header.php:52
+msgid "RSS feed"
+msgstr "RSS akışı"
+
+#: header.php:53
+msgid "Facebook"
+msgstr "Facebook"
+
+#: page.php:20 single.php:43
+msgid "404 — Page not found."
+msgstr "404 — Sayfa bulunamadı."
+
+#: page.php:21 single.php:44 template-parts/list.php:18
+msgid "The page may be gone or the link may be wrong. Try searching."
+msgstr "Sayfa kaldırılmış veya bağlantı yanlış olabilir. Aramayı deneyin."
+
+#: single.php:24
+msgid "Written by"
+msgstr "Yazar"
+
+#: template-parts/list.php:5
+msgid "Search results for"
+msgstr "Arama sonuçları:"
+
+#: template-parts/list.php:17
+msgid "Nothing found"
+msgstr "Hiçbir şey bulunamadı"
