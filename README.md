@@ -28,12 +28,24 @@ On a test site, import one file under **Tools → Import → WordPress**: [Engli
 
 ## WordPress 7.2 changes
 
-- Restored the original card grid and wide sticky-post layout. Sticky posts can use their featured image as the cover.
-- Fixed the mobile search button so the card overlay no longer intercepts taps.
-- Kept the category badges inside their cards in Persian and gave cards without a featured image a readable background.
-- Added core pagination as a fallback for sites without WP-Paginate, plus WordPress comment forms and threaded replies.
+### Compatibility and original design
 
-[Restoration PR #2](https://github.com/arazgray/donext/pull/2)
+- Restored the original card grid and wide sticky-post layout. Sticky posts can use their featured image as the cover.
+- Adopted versioned assets, WordPress document titles, site icons, feeds, and descriptions from current content. The Newsletter plugin handles subscriptions when active.
+- Kept a background for text-only cards and made the decorative card overlay ignore taps. Added core pagination for sites without WP-Paginate, plus native comment forms and replies.
+
+### English and Persian
+
+- Cards, category badges, titles, bylines, and pagination now follow the reading direction on the home, archive, and search views.
+- The mobile category button opens its own list. The collapsed search field is skipped by the keyboard; Escape closes it.
+- Fixed overflow in the mobile comment form and empty search and translated the footer and icon labels.
+
+### Screenshots and packaging
+
+- Added separate English and Persian demos, with captures from WordPress 7.2 and PHP 8.5. The archived screenshot still shows the original featured photographs.
+- `style.css` records Araz Gray’s author details, version, and requirements. The ZIP uses the `donext/` directory.
+
+[Restoration #2](https://github.com/arazgray/donext/pull/2) · [Bilingual demos #3](https://github.com/arazgray/donext/pull/3)
 
 ## Notes
 
