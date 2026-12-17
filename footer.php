@@ -1,10 +1,10 @@
-<?php wp_footer(); ?>
+
     <!--Footer Begin-->
     <footer>
         <div class="container">
             <div class="col-lg-6" id="pages">
                 <ol>
-                    <li><a href="<?php bloginfo('home'); ?>">نخست</a></li>
+                    <li><a href="<?php echo esc_url( home_url() ); ?>"><?php esc_html_e( 'Home', 'donext' ); ?></a></li>
                     <?php
                     wp_list_pages(array(
                         'link_after'   => '',
@@ -14,7 +14,7 @@
                         'show_date'    => '',
                         'sort_column'  => 'menu_order, post_title',
                         'sort_order'   => '',
-                        'title_li'     => __('')
+                        'title_li'     => ''
                     ));
                     ?>
                 </ol>
@@ -30,8 +30,9 @@
         </div>
     </footer>
     <!--Footer End-->
-    <script src="<?php echo get_template_directory_uri(); ?>/js/vendor/jquery-1.11.1.min.js"></script>
-    <script src="<?php echo get_template_directory_uri(); ?>/js/vendor/bootstrap.min.js"></script>
-    <script src="<?php echo get_template_directory_uri(); ?>/js/main.js?ver=9"></script>
+
+
+
+<?php wp_footer(); ?>
 </body>
 </html>

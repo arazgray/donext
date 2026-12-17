@@ -2,30 +2,27 @@
     <div class="container" id="main-container">
         <span id="archiveTitle">
         <?php if ( have_posts() ) : ?>
-                <h3>نتایج جستجو برای <?php echo get_search_query(); ?></h3>
+                <h3><?php esc_html_e( 'Search results for', 'donext' ); ?> <?php echo get_search_query(); ?></h3>
          </span>
       <?php while ( have_posts() ) : the_post(); ?>
        <div id="articles">
-         <article class="col-sm-4 main">
-            <?php echo get_the_post_thumbnail( $post_id,'thumbnail'); ?> 
+         <article <?php post_class( array( 'col-sm-4', 'main', has_post_thumbnail() && ! post_password_required() ? '' : 'no-card-image' ) ); ?>>
+            <?php if ( ! post_password_required() ) the_post_thumbnail( 'thumbnail' ); ?>
             <span class="cat"><?php the_category(' ') ?></span>
             <span class="bg"></span>
             <span class="title"><a href="<?php the_permalink() ?>"><h3><?php the_title(); ?></h3></a></span>
             <span class="author"><?php the_author_posts_link(); ?> - <?php the_time('j F Y') ?></span>
             <?php // the_content(''); ?>
             <?php //the_permalink() ?>
-        </article>         
+        </article>
        </div>
         <?php endwhile; ?>
-        <div id="post-nav-container" class="col-md-12">
-             <?php posts_nav_link('<button class="btn post-nav">', 'Next', '</button>'); ?><br>
-             <?php posts_nav_link('<button class="btn post-nav">', 'Privies', '</button>'); ?>
-        </div>
+        <div id="post-nav-container" class="col-md-12"><?php the_posts_pagination(); ?></div>
         <?php else : ?>
         <div class="row">
           <span class="col-lg-12" id="no-post" >
-              <h2>خطای 404 - یافت نشد!</h2>
-              <span>احتمالا چیزی که بدنبالش هستید پاک شده است یا لینک مرجع شما مشکل دارد. لطفا جستجو نمایید.</span>
+              <h2><?php esc_html_e( '404 — Page not found.', 'donext' ); ?></h2>
+              <span><?php esc_html_e( 'The page may be gone or the link may be wrong. Try searching.', 'donext' ); ?></span>
               <br><br><br><br>
           </span>
         </div>
