@@ -10,9 +10,6 @@
                 <div class="content col-md-8"> <?php the_content(); wp_link_pages(); ?></div>
                 <?php //the_permalink() ?>
             </div>
-            <!-- <div class="col-md-12">
-                <h3>احتمالا این مطالب را بپسندید:</h3>
-            </div>-->
         </article>
        </div>
         <?php endwhile; ?>

@@ -1,0 +1,91 @@
+header #iden {
+    float: inline-start;
+    text-align: start;
+}
+header #iden span, header #iden span sup, header #subscription form p {
+    direction: inherit;
+}
+header #iden span { float: inline-start; padding-inline: 0 16px; }
+header #subscription { float: inline-end; }
+header #subscription form { direction: inherit; }
+header #subscription .subscribe-fields { display: flex; gap: 4px; }
+header #subscription form input[type="email"] {
+    margin: 0;
+    min-inline-size: 0;
+    text-align: start;
+}
+
+#nav > nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    min-height: 44px;
+    padding: 4px 5px;
+}
+#nav nav :is(ol, ul), #nav .search-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 0; }
+#nav nav ul { margin-inline-start: auto; }
+#nav nav ul li, #nav nav a { float: none; margin: 0; }
+#nav :is(#nav-cat, #toggle-search) {
+    border: 0;
+    background: transparent;
+    color: #777;
+    font-size: 1.7rem;
+    min-inline-size: 28px;
+    padding: 3px;
+}
+#nav #search-input { float: none; margin: 0; }
+#nav #search-input:disabled { visibility: hidden; padding: 0; border: 0; }
+#nav #search-input:enabled { width: min(150px, 40vw); padding-inline: 5px; border: 1px solid #dbdbdb; text-align: start; }
+
+#main-container #articles.card-grid { display: flex; flex-wrap: wrap; }
+#main-container #articles.card-grid .main { min-width: 0; max-width: 100%; overflow: hidden; }
+#main-container #articles.card-grid .main img { height: auto; }
+#main-container #articles .main .cat { inset-inline-start: 5px; }
+#main-container #articles .main .bg { pointer-events: none; }
+#main-container #articles .main.no-card-image .bg { margin-top: 0; background-color: #414649; opacity: 1; }
+#main-container #articles .main .title {
+    direction: revert;
+    margin: -110px 0 0;
+    padding-inline: 20px;
+    text-align: start;
+    font: normal 2.6rem/30px yekan, arial;
+    overflow-wrap: anywhere;
+}
+#main-container #articles .main .author {
+    float: inline-start;
+    text-align: start;
+    margin: -40px 20px 0;
+}
+#main-container #articles .sticky img.card-cover { display: block; }
+#main-container #archiveTitle h3, #main-container #articles .single .content p { direction: inherit; text-align: start; }
+#main-container #no-post { padding: 18px 15px; }
+#post-nav-container nav.pagination { border: 0; margin: 0; padding: 0; }
+#post-nav-container .nav-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+#post-nav-container :is(a, span) { float: none; margin: 0; }
+
+footer .container #pages { float: inline-start; direction: inherit; }
+footer .container #iden { float: inline-end; }
+footer .container #pages ol { display: flex; flex-wrap: wrap; float: none; padding-inline-start: 0; }
+footer .container #pages ol li { float: none; margin-inline: 0 16px; }
+footer .container #iden span { direction: inherit; }
+
+.content-comments :is(input:not([type="checkbox"]), textarea), #main-container img, .blog img { max-inline-size: 100%; }
+.content-comments label:not([for="wp-comment-cookies-consent"]) { display: block; }
+:is(.blog, #main-container) :is(pre, .wp-block-table) { overflow-x: auto; }
+:is(a, button, input):focus-visible { outline: 2px solid #b13638 !important; outline-offset: 2px; }
+
+@media (min-width: 992px) {
+    html[dir="rtl"] .blog .row > :is(.col-md-2, .col-md-8) { float: right; }
+}
+
+@media (max-width: 767px) {
+    header #iden, header #subscription { float: none; text-align: center; }
+    header #iden span { float: none; padding-inline: 0; }
+    header #subscription, header #subscription form { max-inline-size: 100%; }
+    #nav nav #category-links, #nav nav ul { display: none; }
+    #nav nav #category-links.visible-categories { display: flex; flex-basis: 100%; }
+    #main-container #articles.card-grid .main { width: 100%; }
+    #main-container #articles .sticky img.card-cover:not(.embedded-cover) { display: none; }
+    #main-container #articles .sticky img.attachment-thumbnail { display: block !important; }
+}

@@ -22,14 +22,10 @@ function donext_assets() {
     wp_enqueue_style( 'donext-font-awesome', $uri . 'css/font-awesome.min.css', $dependencies, $version );
     $dependencies = array( 'donext-font-awesome' );
     wp_enqueue_style( 'donext', $uri . 'style.css', $dependencies, $version );
-    // Empty cards retain the original shadow area instead of overlapping the navigation.
-    wp_add_inline_style( 'donext', '#main-container #articles .main .cat{left:5px}#main-container #articles .main .bg{pointer-events:none}#main-container #articles .main.no-card-image .bg{margin-top:0;background-color:#414649;opacity:1}' );
-    if ( ! is_rtl() ) {
-        wp_add_inline_style( 'donext', 'header #iden span,#main-container #archiveTitle h3,#main-container #articles .main .title,#main-container #articles .single .content p{direction:ltr;text-align:left}' );
-    }
+    wp_enqueue_style( 'donext-layout', $uri . 'css/layout.css', array( 'donext' ), $version );
     wp_enqueue_script( 'donext-navigation', $uri . 'js/navigation.js', array(), $version, true );
     if ( is_child_theme() ) {
-        wp_enqueue_style( 'donext-child', get_stylesheet_uri(), array( 'donext' ), wp_get_theme()->get( 'Version' ) );
+        wp_enqueue_style( 'donext-child', get_stylesheet_uri(), array( 'donext-layout' ), wp_get_theme()->get( 'Version' ) );
     }
     if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
         wp_enqueue_script( 'comment-reply' );

@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-17T04:25:59+00:00\n"
-"Project-Id-Version: DoNext 2.0.1\n"
+"POT-Creation-Date: 2026-12-17T06:37:13+00:00\n"
+"Project-Id-Version: DoNext 2.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/donext\n"
 "X-Domain: donext\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -39,53 +39,20 @@ msgstr ""
 msgid "https://arazgray.com/"
 msgstr ""
 
-#: archive.php:6
-msgid "Category:"
-msgstr ""
-
-#: archive.php:8
-msgid "Tag:"
-msgstr ""
-
-#: archive.php:10
-#: archive.php:12
-#: archive.php:14
-msgid "Posts from"
-msgstr ""
-
-#: archive.php:16
-msgid "Author archive"
-msgstr ""
-
-#: archive.php:18
-msgid "Archive"
-msgstr ""
-
-#: archive.php:38
-#: index.php:37
-#: page.php:23
-#: search.php:24
-#: single.php:43
-msgid "404 — Page not found."
-msgstr ""
-
-#: archive.php:39
-#: index.php:38
-#: page.php:24
-#: search.php:25
-#: single.php:44
-msgid "The page may be gone or the link may be wrong. Try searching."
-msgstr ""
-
 #: comments.php:15
 msgid "Your comment"
 msgstr ""
 
 #: footer.php:7
+#: header.php:31
 msgid "Home"
 msgstr ""
 
-#: functions.php:69
+#: footer.php:28
+msgid "Non-commercial use is permitted with attribution."
+msgstr ""
+
+#: functions.php:65
 msgid "Sidebar"
 msgstr ""
 
@@ -97,20 +64,58 @@ msgstr ""
 msgid "Subscribe to receive new DoNext posts by email."
 msgstr ""
 
-#: header.php:19
 #: header.php:20
 msgid "Your Email"
 msgstr ""
 
+#: header.php:21
+msgid "Subscribe"
+msgstr ""
+
+#: header.php:28
+msgid "Primary navigation"
+msgstr ""
+
 #: header.php:29
-#: header.php:30
+msgid "Categories"
+msgstr ""
+
+#: header.php:46
+#: header.php:48
 msgid "Search"
 msgstr ""
 
-#: search.php:5
-msgid "Search results for"
+#: header.php:52
+msgid "RSS feed"
+msgstr ""
+
+#: header.php:53
+msgid "Facebook"
+msgstr ""
+
+#: header.php:54
+msgid "X"
+msgstr ""
+
+#: page.php:20
+#: single.php:43
+msgid "404 — Page not found."
+msgstr ""
+
+#: page.php:21
+#: single.php:44
+#: template-parts/list.php:18
+msgid "The page may be gone or the link may be wrong. Try searching."
 msgstr ""
 
 #: single.php:24
 msgid "Written by"
+msgstr ""
+
+#: template-parts/list.php:5
+msgid "Search results for"
+msgstr ""
+
+#: template-parts/list.php:17
+msgid "Nothing found"
 msgstr ""

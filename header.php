@@ -16,20 +16,19 @@
         <div id="subscription">
            <form method="post" action="<?php echo esc_url( add_query_arg( 'na', 's', home_url( '/' ) ) ); ?>">
             <p><?php esc_html_e( 'Subscribe to receive new DoNext posts by email.', 'donext' ); ?></p>
-            <button id="magna" class="btn" type="submit" aria-label="<?php esc_attr_e( 'Your Email', 'donext' ); ?>" <?php disabled( ! class_exists( 'Newsletter' ) ); ?>><i class="fa fa-envelope" aria-hidden="true"></i></button>
-            <input type="email" class="form-control" placeholder="<?php esc_attr_e( 'Your Email', 'donext' ); ?>" aria-label="<?php esc_attr_e( 'Your Email', 'donext' ); ?>" name="ne" required <?php disabled( ! class_exists( 'Newsletter' ) ); ?>>
+            <div class="subscribe-fields">
+                <input type="email" class="form-control" placeholder="<?php esc_attr_e( 'Your Email', 'donext' ); ?>" aria-label="<?php esc_attr_e( 'Your Email', 'donext' ); ?>" name="ne" required <?php disabled( ! class_exists( 'Newsletter' ) ); ?>>
+                <button id="magna" class="btn" type="submit" aria-label="<?php esc_attr_e( 'Subscribe', 'donext' ); ?>" <?php disabled( ! class_exists( 'Newsletter' ) ); ?>><i class="fa fa-envelope" aria-hidden="true"></i></button>
+            </div>
            </form>
         </div>
     </div>
 </header>
 <div id="nav" class="container">
-   <nav>
-        <a id="nav-cat" href="/categories"><i class="fa fa-bars"></i></a>
-
-        <form action="<?php echo esc_url( home_url() ); ?>"><input type="text" placeholder="<?php esc_attr_e( 'Search', 'donext' ); ?>" id="search-input" name="s"></form>
-        <a href="#search-input" id="toggle-search" aria-expanded="false" aria-controls="search-input" aria-label="<?php esc_attr_e( 'Search', 'donext' ); ?>"><i class="fa fa-search" aria-hidden="true"></i></a>
-        <ol>
-            <li><a href="<?php echo esc_url( home_url() ); ?>"><i class="fa fa-home"></i></a></li>
+   <nav aria-label="<?php esc_attr_e( 'Primary navigation', 'donext' ); ?>">
+        <button type="button" id="nav-cat" aria-expanded="false" aria-controls="category-links" aria-label="<?php esc_attr_e( 'Categories', 'donext' ); ?>"><i class="fa fa-bars" aria-hidden="true"></i></button>
+        <ol id="category-links">
+            <li><a href="<?php echo esc_url( home_url() ); ?>" aria-label="<?php esc_attr_e( 'Home', 'donext' ); ?>"><i class="fa fa-home" aria-hidden="true"></i></a></li>
             <?php
             wp_list_categories(array(
                 'link_after'   => '',
@@ -43,11 +42,16 @@
             ));
             ?>
         </ol>
+        <div class="search-tools">
+            <button type="button" id="toggle-search" aria-expanded="false" aria-controls="search-input" aria-label="<?php esc_attr_e( 'Search', 'donext' ); ?>"><i class="fa fa-search" aria-hidden="true"></i></button>
+            <form role="search" action="<?php echo esc_url( home_url() ); ?>">
+                <input type="search" placeholder="<?php esc_attr_e( 'Search', 'donext' ); ?>" aria-label="<?php esc_attr_e( 'Search', 'donext' ); ?>" id="search-input" name="s" disabled>
+            </form>
+        </div>
         <ul>
-            <li><a href="<?php echo esc_url( get_feed_link() ); ?>" title="دونکست را از  طریق فید دنبال کنید"><span class="fa-stack"><i class="fa fa-circle fa-stack-2x"></i><i class="fa fa-rss fa-stack-1x fa-inverse"></i></span></a></li>
-            <li><a href="https://facebook.com/donextir" title="صفحه دونکست را در فیسبوک لایک کنید"><span class="fa-stack"><i class="fa fa-circle fa-stack-2x"></i><i class="fa fa-facebook fa-stack-1x fa-inverse"></i></span></a></li>
-            <li><a href="https://twitter.com/donext_ir" title="دونسکت را در توییتر دنبال نمایید"><span class="fa-stack"><i class="fa fa-circle fa-stack-2x"></i><i class="fa fa-twitter fa-stack-1x fa-inverse"></i></span></a></li>
-            <li><a href="https://plus.google.com/104754095111715272911/posts?hl=en" title="صفحه دونکست در گوگل‌پلاس را پیگیری نمایید"><span class="fa-stack"><i class="fa fa-circle fa-stack-2x"></i><i class="fa fa-google-plus fa-stack-1x fa-inverse"></i></span></a></li>
+            <li><a href="<?php echo esc_url( get_feed_link() ); ?>" aria-label="<?php esc_attr_e( 'RSS feed', 'donext' ); ?>"><span class="fa-stack" aria-hidden="true"><i class="fa fa-circle fa-stack-2x"></i><i class="fa fa-rss fa-stack-1x fa-inverse"></i></span></a></li>
+            <li><a href="https://facebook.com/donextir" aria-label="<?php esc_attr_e( 'Facebook', 'donext' ); ?>"><span class="fa-stack" aria-hidden="true"><i class="fa fa-circle fa-stack-2x"></i><i class="fa fa-facebook fa-stack-1x fa-inverse"></i></span></a></li>
+            <li><a href="https://twitter.com/donext_ir" aria-label="<?php esc_attr_e( 'X', 'donext' ); ?>"><span class="fa-stack" aria-hidden="true"><i class="fa fa-circle fa-stack-2x"></i><i class="fa fa-twitter fa-stack-1x fa-inverse"></i></span></a></li>
 
         </ul>
     </nav>

@@ -25,7 +25,7 @@
                     <li><a href="http://graphteam.ir"><img src="<?php echo get_template_directory_uri(); ?>/img/graphteam.png" title="Content by GraphTeam"></a></li>
                     <li><a href="http://alirezagholami.com"><img src="<?php echo get_template_directory_uri(); ?>/img/alirezagholami.png" title="Design/Development by Alireza Gholami"></a></li>
                 </ul>
-                <span>استفاده‌ی غیرتجاری از محتوا، با ذکر منبع ایرادی ندارد.</span>
+                <span><?php esc_html_e( 'Non-commercial use is permitted with attribution.', 'donext' ); ?></span>
             </div>
         </div>
     </footer>
