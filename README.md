@@ -2,9 +2,9 @@
 
 The original DoNext wordmark, category bar, image cards, and wide sticky story.
 
-![Original DoNext screenshot](screenshot.png)
+![DoNext running on WordPress 7.2](docs/restored.png)
 
-[See the restored theme running on WordPress 7.2](docs/restored.png)
+[Original screenshot](docs/original-screenshot.png)
 
 ## Install
 
@@ -20,7 +20,7 @@ Import [`demo/content.xml`](demo/content.xml) into a test site via **Tools → I
 
 ## Notes
 
-The reference screenshot shows the original published stories. Demo posts supply sample text; add your own featured images in the Media Library. The stylesheet keeps its original GPL notice.
+The original screenshot shows the published stories and their featured photos. Those photos are not part of the theme, so the new preview uses demo text without replacement photos. You can add your own featured images in the Media Library. The stylesheet keeps its original GPL notice.
 
 [Araz Gray](https://arazgray.com/) · [contact@arazgray.com](mailto:contact@arazgray.com) · [License](LICENSE)
 
