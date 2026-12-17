@@ -1,34 +1,28 @@
 # DoNext
 
-A WordPress magazine theme with a red wordmark, a lead story, and a grid of image-led articles.
+The original DoNext wordmark, category bar, image cards, and wide sticky story.
 
-![DoNext with a red wordmark, one wide lead story, and a row of three image cards](docs/home.png)
+![DoNext running on WordPress 7.2](docs/restored.png)
 
-[Mobile home page](docs/mobile.png) · [Mobile article and comments](docs/post-mobile.png)
+[Original screenshot](docs/original-screenshot.png)
 
-## Setup
+## Install
 
-Download the repository ZIP. In WordPress, go to **Appearance → Themes → Add New → Upload Theme**, then activate **DoNext**. The theme was tested with WordPress 7.2 and PHP 8.5 and requires PHP 8.2 or later.
+Upload the theme ZIP under **Appearance → Themes → Add New → Upload Theme**. When upgrading, keep the `donext` directory name so WordPress retains the theme’s saved settings.
 
-If you are replacing an older installation, back up the site and keep the existing theme folder name. WordPress uses it to associate saved theme settings and menu assignments with the theme.
+Set the site name, create a few categories, and give posts featured images. Mark a post sticky to use the wide cover layout. The search icon expands the original search field.
 
-Set the site name, tagline, logo, and site icon in WordPress. Set a featured image on posts for the front-page cards. The first story runs full width. For the layout shown, set **Settings → Reading → Blog pages show at most** to four posts.
-
-Posts support categories, tags, featured images, and threaded comments. Use the block editor or the classic editor. If another plugin handles descriptions, you can disable the theme’s meta description with the `donext_meta_description` filter.
+Tested on WordPress 7.2 and PHP 8.5. Choose **English (United States)** or **فارسی** under **Settings → General → Site Language**. For another language, start with [`languages/donext.pot`](languages/donext.pot).
 
 ## Demo
 
-Import [`demo/content.xml`](demo/content.xml) on a test site with **Tools → Import → WordPress**. Set the home page to **Your latest posts** and assign the sample pages to your primary menu. Upload the images in [`demo/`](demo/) and assign one to each of the first four posts in the order `01` to `04`.
+Import [`demo/content.xml`](demo/content.xml) into a test site via **Tools → Import → WordPress**. The sample posts, pages, and comment do not change your site settings.
 
-## Languages
+## Notes
 
-Choose **English (United States)** or **فارسی** under **Settings → General → Site Language**. The theme follows the site’s reading direction and translates interface labels. To add a language, start with [`languages/donext.pot`](languages/donext.pot). Translate your menu labels and content in WordPress.
+The original screenshot shows the published stories and their featured photos. Those photos are not part of the theme, so the new preview uses demo text without replacement photos. You can add your own featured images in the Media Library. The stylesheet keeps its original GPL notice.
 
-## About this theme
-
-Archived articles work without a featured image. The previous `sidebar` widget area is still available under **Footer widgets**.
-
-[Araz Gray](https://arazgray.com/) · [contact@arazgray.com](mailto:contact@arazgray.com) · [MIT](LICENSE)
+[Araz Gray](https://arazgray.com/) · [contact@arazgray.com](mailto:contact@arazgray.com) · [License](LICENSE)
 
 ## More themes by Araz Gray
 

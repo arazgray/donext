@@ -1,5 +1,5 @@
 # Copyright (C) 2026 Araz Gray
-# This file is distributed under the MIT.
+# This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-16T21:40:34+00:00\n"
-"Project-Id-Version: DoNext 2.0.0\n"
+"POT-Creation-Date: 2026-12-17T04:25:59+00:00\n"
+"Project-Id-Version: DoNext 2.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/donext\n"
 "X-Domain: donext\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the theme
 #: style.css:7
-msgid "An editorial theme with a red masthead and a lead story above a grid of featured images."
+msgid "The original DoNext classic WordPress theme."
 msgstr ""
 
 #. Author of the theme
@@ -39,50 +39,78 @@ msgstr ""
 msgid "https://arazgray.com/"
 msgstr ""
 
-#: comments.php:12
-#: comments.php:14
-msgid "Comments"
+#: archive.php:6
+msgid "Category:"
 msgstr ""
 
-#: entry.php:11
-msgid "Untitled"
+#: archive.php:8
+msgid "Tag:"
 msgstr ""
 
-#: entry.php:35
-msgid "Continue reading"
+#: archive.php:10
+#: archive.php:12
+#: archive.php:14
+msgid "Posts from"
 msgstr ""
 
-#: footer.php:5
-msgid "RSS feed"
+#: archive.php:16
+msgid "Author archive"
 msgstr ""
 
-#: functions.php:24
-#: header.php:25
-msgid "Primary navigation"
+#: archive.php:18
+msgid "Archive"
 msgstr ""
 
-#: functions.php:72
-msgid "Footer widgets"
+#: archive.php:38
+#: index.php:37
+#: page.php:23
+#: search.php:24
+#: single.php:43
+msgid "404 — Page not found."
 msgstr ""
 
-#: header.php:10
-msgid "Skip to content"
+#: archive.php:39
+#: index.php:38
+#: page.php:24
+#: search.php:25
+#: single.php:44
+msgid "The page may be gone or the link may be wrong. Try searching."
 msgstr ""
 
-#: header.php:27
+#: comments.php:15
+msgid "Your comment"
+msgstr ""
+
+#: footer.php:7
 msgid "Home"
 msgstr ""
 
-#. translators: %s: The visitor's search term.
-#: index.php:14
-#, php-format
-msgid "Search results for: %s"
+#: functions.php:69
+msgid "Sidebar"
 msgstr ""
 
-#: index.php:35
-msgid "Page not found"
+#: header.php:14
+msgid "Beta"
 msgstr ""
 
-#: index.php:37
-msgid "Nothing found. Try searching for something else."
+#: header.php:18
+msgid "Subscribe to receive new DoNext posts by email."
+msgstr ""
+
+#: header.php:19
+#: header.php:20
+msgid "Your Email"
+msgstr ""
+
+#: header.php:29
+#: header.php:30
+msgid "Search"
+msgstr ""
+
+#: search.php:5
+msgid "Search results for"
+msgstr ""
+
+#: single.php:24
+msgid "Written by"
 msgstr ""

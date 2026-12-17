@@ -1,44 +1,44 @@
 <?php get_header(); ?>
-<div class="shell layout">
-
-	<main id="main" tabindex="-1">
-		<?php if ( is_archive() ) : ?>
-			<header class="listing">
-				<?php the_archive_title( '<h1>', '</h1>' ); ?>
-				<?php the_archive_description(); ?>
-			</header>
-		<?php elseif ( is_search() ) : ?>
-			<h1 class="listing">
-				<?php
-				/* translators: %s: The visitor's search term. */
-				printf( esc_html__( 'Search results for: %s', 'donext' ), '<bdi>' . esc_html( get_search_query( false ) ) . '</bdi>' );
-				?>
-			</h1>
-		<?php elseif ( is_home() && ! is_front_page() ) : ?>
-			<h1 class="listing"><?php single_post_title(); ?></h1>
-		<?php endif; ?>
-
-		<?php if ( have_posts() ) : ?>
-			<div class="entries">
-				<?php while ( have_posts() ) : ?>
-					<?php the_post(); ?>
-					<?php get_template_part( 'entry' ); ?>
-					<?php if ( is_singular() && ( comments_open() || get_comments_number() ) ) : ?>
-						<?php comments_template(); ?>
-					<?php endif; ?>
-				<?php endwhile; ?>
-			</div>
-			<?php the_posts_pagination(); ?>
-		<?php else : ?>
-			<div class="empty">
-				<?php if ( is_404() ) : ?>
-					<h1><?php esc_html_e( 'Page not found', 'donext' ); ?></h1>
-				<?php endif; ?>
-				<p><?php esc_html_e( 'Nothing found. Try searching for something else.', 'donext' ); ?></p>
-				<?php get_search_form(); ?>
-			</div>
-		<?php endif; ?>
-	</main>
-
-</div>
+    <div class="container" id="main-container">
+      <div id="articles" class="col-md-12">
+       <?php if ( have_posts() ) : ?>
+        <?php while ( have_posts() ) : the_post(); ?>
+        <?php $image_class = has_post_thumbnail() && ! post_password_required() ? '' : 'no-card-image'; ?>
+        <article <?php post_class( array( 'col-sm-4', 'main', $image_class ) ); ?>>
+            <?php
+            if ( ! post_password_required() ) {
+                if ( is_sticky() ) {
+                    $cover = get_post_thumbnail_id();
+                    if ( $cover ) {
+                        echo wp_get_attachment_image( $cover, 'large', false, array( 'id' => 'cover' ) );
+                    } else {
+                        $markup = new WP_HTML_Tag_Processor( get_post_field( 'post_content', get_the_ID() ) );
+                        if ( $markup->next_tag( 'IMG' ) && $markup->get_attribute( 'src' ) ) {
+                            printf( '<img id="cover" src="%s" alt="">', esc_url( $markup->get_attribute( 'src' ) ) );
+                        }
+                    }
+                }
+                the_post_thumbnail( 'thumbnail' );
+            }
+            ?>
+            <span class="cat"><?php the_category(' ') ?></span>
+            <span class="bg"></span>
+            <span class="title"><a href="<?php the_permalink() ?>"><h3><?php the_title(); ?></h3></a></span>
+            <span class="author"><?php the_author_posts_link(); ?> - <?php the_time('j F Y') ?></span>
+            <?php // the_content(''); ?>
+            <?php //the_permalink() ?>
+        </article>
+        <?php endwhile; ?>
+       </div>
+       <?php if ( function_exists( 'wp_paginate' ) ) { wp_paginate(); } else { the_posts_pagination(); } ?>
+       <?php else : ?>
+       <div class="col-lg-12" style="text-align:center;direction:rtl;font: normal 2rem mitra;">
+          <br><br><br><br>
+          <h2 style="font: bold 3rem mitra;"><?php esc_html_e( '404 — Page not found.', 'donext' ); ?></h2>
+          <span><?php esc_html_e( 'The page may be gone or the link may be wrong. Try searching.', 'donext' ); ?></span>
+          <br><br><br><br>
+       </div>
+    <?php endif; ?>
+    </div>
+    &nbsp;
 <?php get_footer(); ?>
