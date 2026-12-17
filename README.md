@@ -2,7 +2,15 @@
 
 The original DoNext wordmark, category bar, image cards, and wide sticky story.
 
-![DoNext running on WordPress 7.2](docs/restored.png)
+## Screenshots
+
+### English (LTR)
+
+![DoNext in English on WordPress 7.2](docs/restored-en.png)
+
+### فارسی (RTL)
+
+![DoNext in Persian on WordPress 7.2](docs/restored.png)
 
 [Original screenshot](docs/original-screenshot.png)
 
@@ -16,7 +24,16 @@ Tested on WordPress 7.2 and PHP 8.5. Choose **English (United States)** or **ف�
 
 ## Demo
 
-Import [`demo/content.xml`](demo/content.xml) into a test site via **Tools → Import → WordPress**. The sample posts, pages, and comment do not change your site settings.
+On a test site, import one file under **Tools → Import → WordPress**: [English](demo/content-en.xml) or [فارسی](demo/content.xml). Both include sample posts, pages, categories, tags, a comment, and a menu. Set the matching **Site Language** and choose **Your latest posts** under **Settings → Reading**.
+
+## WordPress 7.2 changes
+
+- Restored the original card grid and wide sticky-post layout. Sticky posts can use their featured image as the cover.
+- Fixed the mobile search button so the card overlay no longer intercepts taps.
+- Kept the category badges inside their cards in Persian and gave cards without a featured image a readable background.
+- Added core pagination as a fallback for sites without WP-Paginate, plus WordPress comment forms and threaded replies.
+
+[Restoration PR #2](https://github.com/arazgray/donext/pull/2)
 
 ## Notes
 
